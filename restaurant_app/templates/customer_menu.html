@@ -1,0 +1,17 @@
+<h1>Restaurant Menu</h1>
+
+<table>
+    <tr>
+        <th>Restaurant</th>
+        <th>Food Item</th>
+        <th>Price</th>
+    </tr>
+
+     {% for item in menu %}
+    <tr>
+        <td>{{ item.restaurant }}</td>
+        <td>{{ item.item_name }}</td>
+        <td>{{ item.price }}</td>
+    </tr>
+    {% endfor %}
+</table>

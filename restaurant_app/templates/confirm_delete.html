@@ -1,0 +1,9 @@
+<h1>Delete Restaurant</h1>
+
+<p>Are you sure you want to delete {{ restaurant.restaurant_name }}?</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <button type="submit">Yes Delete</button>
+</form>

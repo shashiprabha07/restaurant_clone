@@ -1,0 +1,11 @@
+<h1>Available Restaurants</h1>
+
+{% for restaurant in restaurants %}
+
+<h2>{{ restaurant.restaurant_name }}</h2>
+<p>Location: {{ restaurant.location }}</p>
+<p>Cuisine: {{ restaurant.cuisine }}</p>
+<p>Rating: {{ restaurant.rating }}</p>
+<hr>
+
+{% endfor %}

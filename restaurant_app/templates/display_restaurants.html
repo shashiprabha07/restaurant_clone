@@ -1,0 +1,31 @@
+<h1>Restaurants</h1>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Location</th>
+        <th>Cuisine</th>
+        <th>Rating</th>
+        <th>Update</th>
+        <th>Delete</th>
+    </tr>
+
+    {% for restaurant in restaurants %}
+    <tr>
+        <td>{{ restaurant.id }}</td>
+        <td>{{ restaurant.restaurant_name }}</td>
+        <td>{{ restaurant.location }}</td>
+        <td>{{ restaurant.cuisine }}</td>
+        <td>{{ restaurant.rating }}</td>
+
+        <td>
+            <a href="/update_restaurant/{{ restaurant.id }}/">Update</a>
+        </td>
+
+        <td>
+            <a href="/delete_restaurant/{{ restaurant.id }}/">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
